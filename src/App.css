@@ -1,0 +1,17 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app__background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.app__content {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
