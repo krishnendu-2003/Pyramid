@@ -1,16 +1,31 @@
 .app {
+  height: 100vh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.app__hero {
+  min-height: 100vh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.app__pyramid {
   position: relative;
   min-height: 100vh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
   overflow: hidden;
 }
 
-.app__background {
-  position: fixed;
+.app__pyramid-bg {
+  position: absolute;
   inset: 0;
   z-index: 0;
 }
 
-.app__content {
+.app__pyramid-content {
   position: relative;
   z-index: 1;
   min-height: 100vh;

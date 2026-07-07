@@ -2,12 +2,12 @@ export const items = [
   {
     id: '01',
     label: 'Page Request Matrix',
-    description: 'On average of 8k+ users to visit our  website. Total of 300k in last month',
+    description: 'On average of 10k+ users to visit our  website daily. Total of 300k in last month',
   },
   {
     id: '02',
     label: 'Early signups',
-    description: '6.7k users to join the waitlist',
+    description: '6.7k+ users to join the waitlist',
   },
   {
     id: '03',

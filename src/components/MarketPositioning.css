@@ -1,0 +1,337 @@
+.positioning {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2.5rem 4.5rem;
+  background: #000;
+}
+
+.positioning__container {
+  width: min(1180px, 100%);
+}
+
+.positioning__eyebrow {
+  margin: 0 0 1.35rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #737370;
+}
+
+.positioning__headline {
+  margin: 0 0 2.75rem;
+  max-width: 16em;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.65rem, 4.6vw, 3.85rem);
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.05;
+  color: #f7f5f1;
+  letter-spacing: -0.01em;
+}
+
+.positioning__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 272px;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.positioning__chart-area {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  padding: 0.5rem 1rem 3.25rem 6.25rem;
+  box-sizing: border-box;
+}
+
+.positioning__plot {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.positioning__grid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.positioning__grid-line {
+  stroke: #8a8a86;
+  stroke-width: 1;
+  opacity: 0.7;
+}
+
+.positioning__grid-arrow {
+  fill: #b8b8b4;
+}
+
+.positioning__axis {
+  position: absolute;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a8a86;
+  line-height: 1.4;
+}
+
+.positioning__axis--y-top {
+  top: -0.15rem;
+  right: calc(100% + 0.9rem);
+  text-align: right;
+}
+
+.positioning__axis--y-bottom {
+  bottom: -0.15rem;
+  right: calc(100% + 0.9rem);
+  text-align: right;
+}
+
+.positioning__axis--x-left {
+  top: calc(100% + 1rem);
+  left: 12%;
+}
+
+.positioning__axis--x-right {
+  top: calc(100% + 1rem);
+  left: 62%;
+}
+
+.positioning__quadrant-one {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 50%;
+  padding: 4% 10% 4% 4%;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.positioning__competitor {
+  position: absolute;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  max-width: 11rem;
+  z-index: 1;
+}
+
+.positioning__quadrant-one .positioning__competitor {
+  max-width: 100%;
+}
+
+.positioning__competitor--wise {
+  top: 0;
+  left: 0;
+}
+
+.positioning__competitor--payoneer {
+  top: 34%;
+  left: 0;
+}
+
+.positioning__competitor--skydo {
+  top: 66%;
+  left: 0;
+}
+
+.positioning__competitor-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: 0.32rem;
+  border-radius: 50%;
+  background: #8a8a86;
+}
+
+.positioning__competitor-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.positioning__competitor-name {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #eceae5;
+  line-height: 1.2;
+}
+
+.positioning__competitor-note {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: #8a8a86;
+  line-height: 1.5;
+}
+
+.positioning__lumeo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 1rem;
+  border: 1px solid #c9923e;
+  box-sizing: border-box;
+  background: linear-gradient(
+    160deg,
+    rgba(201, 146, 62, 0.32) 0%,
+    rgba(150, 100, 40, 0.14) 45%,
+    rgba(60, 44, 20, 0.08) 100%
+  );
+  z-index: 2;
+}
+
+.positioning__lumeo-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f2b45c, #d9902f 70%);
+  box-shadow:
+    0 0 16px rgba(217, 144, 47, 0.6),
+    0 0 32px rgba(217, 144, 47, 0.3);
+}
+
+.positioning__lumeo-label {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  text-align: center;
+  color: #e0a34d;
+}
+
+.positioning__lumeo-name {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(1.4rem, 2.8vw, 1.95rem);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.positioning__lumeo-sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  font-weight: 400;
+}
+
+.positioning__panel {
+  padding: 1.55rem 1.35rem 1.7rem;
+  border-radius: 14px;
+  background: #111111;
+  border: 1px solid #1c1c1a;
+}
+
+.positioning__panel-title {
+  position: relative;
+  margin: 0 0 1.3rem;
+  padding-bottom: 0.85rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #c9923e;
+}
+
+.positioning__panel-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 2.4rem;
+  height: 1px;
+  background: #c9923e;
+}
+
+.positioning__panel-lead {
+  margin: 0;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.84rem;
+  line-height: 1.7;
+  color: #d8d6d2;
+}
+
+.positioning__panel-body {
+  margin: 0.95rem 0 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: #737370;
+}
+
+.positioning__scroll-hint {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #4a4a48;
+}
+
+.positioning__scroll-line {
+  width: 1px;
+  height: 1.6rem;
+  background: linear-gradient(to bottom, #4a4a48 0%, transparent 100%);
+}
+
+@media (max-width: 960px) {
+  .positioning__content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .positioning__chart-area {
+    max-width: 100%;
+  }
+
+  .positioning__headline {
+    max-width: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .positioning {
+    padding: 2.25rem 1.15rem 3.5rem;
+  }
+
+  .positioning__chart-area {
+    padding: 0.5rem 0.5rem 3rem 4.5rem;
+  }
+
+  .positioning__competitor {
+    max-width: 8.5rem;
+  }
+
+  .positioning__competitor-name {
+    font-size: 0.76rem;
+  }
+
+  .positioning__competitor-note,
+  .positioning__axis {
+    font-size: 0.62rem;
+  }
+}
